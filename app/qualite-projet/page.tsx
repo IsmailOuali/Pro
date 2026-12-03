@@ -10,13 +10,13 @@ export default function QualiteProjet() {
       id: "approvisionnements",
       title: "Contrôle des approvisionnements",
       description: "Les approvisionnements jouent un rôle crucial dans la conformité d'un projet. Leur contrôle est un levier indispensable pour répondre aux exigences du domaine. Prouv dispose des ressources et du savoir nécessaires pour faire la vérification physique et documentaire (RFF) des approvisionnements sous RCCM ou autre norme applicable, et selon les Spécifications Techniques d'Achat (STA) applicables.",
-      image: "/images/technicien-chaufferie.jpg"
+      image: "/images/qualite-projet-1.jpg"
     },
     {
       id: "sta",
       title: "Rédaction et vérification de STA",
       description: "La mise en place d'une Spécification Technique d'Achat (STA) permet de cadrer l'aspect technique et le niveau de qualité exigé pour les approvisionnements. Elle permet également de faciliter la compréhension des requis aux fournisseurs, en charge de réaliser les approvisionnements. Ce document participe à la conformité des approvisionnements. Prouv dispose des ressources pour rédiger ou vérifier vos STA (RCCM, CODETI ou autre norme).",
-      image: "/images/documentation.svg"
+      image: "/images/qualite-projet-offre-2.jpg"
     },
     {
       id: "suivi-operationnel",
@@ -44,7 +44,7 @@ export default function QualiteProjet() {
       <section className="relative h-screen w-full flex items-center justify-center overflow-hidden">
         <div 
           className="absolute inset-0 w-full h-full z-0 bg-fixed bg-cover bg-center grayscale brightness-50"
-          style={{ backgroundImage: `url('/images/equipe-ingenieurs.jpg')` }}
+          style={{ backgroundImage: `url('/images/qualite-systeme-1.jpg')` }}
         />
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1.5, delay: 0.2 }} className="absolute inset-0 bg-[#4b7ebb]/60 mix-blend-multiply z-0" />
         
@@ -53,9 +53,9 @@ export default function QualiteProjet() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1 }}
-            className="text-[10px] md:text-xs uppercase tracking-[0.3em] font-light text-white/80 mb-6"
+            className="text-[10px] md:text-xs tracking-[0.3em] font-light text-white/80 mb-6"
           >
-            NOTRE EXPERTISE
+            Notre expertise
           </motion.h3>
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}

@@ -48,9 +48,9 @@ export default function AuditInterneExterne() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1 }}
-            className="text-[10px] md:text-xs uppercase tracking-[0.3em] font-light text-white/80 mb-6"
+            className="text-[10px] md:text-xs tracking-[0.3em] font-light text-white/80 mb-6"
           >
-            NOTRE EXPERTISE
+            Notre expertise
           </motion.h3>
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}

@@ -11,7 +11,7 @@ export default function QualiteSysteme() {
       id: "semi-autonomie",
       title: "Accompagnement en semi-autonomie",
       description: "Prouv intervient au début de votre démarche de certification afin d'établir un constat sur l'état du système existant vis-à-vis du référentiel désiré. À la suite de cet audit, un rapport détaillé est remis, constatant les potentiels écarts et bonnes pratiques. Prouv émet des conseils en guise de ligne de conduite, adaptés à chaque organisation pour que les collaborateurs puissent continuer la mise en place de la certification en toute autonomie avec le suivi régulier de nos consultants (réunions, vérification des documents rédigés...).",
-      image: "/images/hall-reacteur-vue-haute.jpg"
+      image: "/images/qualite-systeme-1.jpg"
     },
     {
       id: "accompagnement-complet",
@@ -23,7 +23,7 @@ export default function QualiteSysteme() {
       id: "culture-surete",
       title: "Sensibilisation à la culture sûreté",
       description: "Travailler dans le domaine du nucléaire nécessite d'être conscient des enjeux de ce milieu et des responsabilités que chaque collaborateur porte. Prouv propose des sessions de sensibilisations du personnel avec évaluation des acquis à l'issue de chaque session.",
-      image: "/images/salle-turbines.jpg"
+      image: "/images/qualite-systeme-offre-3.webp"
     },
     {
       id: "procedures",
@@ -54,9 +54,9 @@ export default function QualiteSysteme() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1 }}
-            className="text-[10px] md:text-xs uppercase tracking-[0.3em] font-light text-white/80 mb-6"
+            className="text-[10px] md:text-xs tracking-[0.3em] font-light text-white/80 mb-6"
           >
-            NOTRE EXPERTISE
+            Notre expertise
           </motion.h3>
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}

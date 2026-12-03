@@ -9,14 +9,19 @@
   --font-heading: var(--font-heading), sans-serif;
 }
 
-/* Justify paragraph text in main content only (not footer) */
-/* Hyphenation (html lang="fr") avoids the large word gaps ("trous") that
-   justification creates in narrow columns. */
+/* Uniform word spacing site-wide: no justification (it stretches the gaps
+   between words differently on every line) and no hyphenation. All text uses
+   the font's natural word spacing, left-aligned. */
+html, body {
+  word-spacing: normal;
+  letter-spacing: normal;
+}
+
 main p {
-  text-align: justify;
-  hyphens: auto;
-  -webkit-hyphens: auto;
-  text-justify: inter-word;
+  text-align: left;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+  word-spacing: normal;
   text-wrap: pretty;
 }
 
