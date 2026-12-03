@@ -45,7 +45,7 @@ export default function QualiteSysteme() {
       <section className="relative h-screen w-full flex items-center justify-center overflow-hidden">
         <div 
           className="absolute inset-0 w-full h-full z-0 bg-fixed bg-cover bg-center grayscale brightness-50"
-          style={{ backgroundImage: `url('/images/centrale-chooz.jpg')` }}
+          style={{ backgroundImage: `url('/images/qualite-systeme-1.jpg')` }}
         />
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1.5, delay: 0.2 }} className="absolute inset-0 bg-[#4b7ebb]/60 mix-blend-multiply z-0" />
         
