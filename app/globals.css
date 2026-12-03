@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+/* Map Montserrat to font-heading utility class */
+@theme {
+  --font-heading: var(--font-heading), sans-serif;
+}
+
+/* Justify paragraph text in main content only (not footer) */
+/* Hyphenation (html lang="fr") avoids the large word gaps ("trous") that
+   justification creates in narrow columns. */
+main p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  text-justify: inter-word;
+  text-wrap: pretty;
+}
+
+/* Page-intro titles are <p class="font-heading">: keep them centred, no justify/hyphens */
+main p.font-heading {
+  text-align: center;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+/* Headings and short card text: never hyphenate */
+main h1, main h2, main h3 {
+  hyphens: manual;
+  text-wrap: balance;
+}
+
+/* Fix: prevent blue flash on page load — ensure white background immediately */
+html {
+  background-color: #FAFAFA;
+}
